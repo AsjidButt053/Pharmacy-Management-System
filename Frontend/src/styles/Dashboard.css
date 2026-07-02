@@ -1,0 +1,347 @@
+/* 
+ * Dashboard Styling Sheet
+ * High-end enterprise aesthetic for Medistro analytical logs, warning panels, and quick actions.
+ */
+
+.dashboard-header {
+  margin-bottom: 32px;
+}
+
+.dashboard-header h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: var(--gray-900);
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: var(--gray-500);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+/* Dashboard Layout Grid */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 30px;
+  margin-bottom: 30px;
+}
+
+.dashboard-card {
+  background: white;
+  border-radius: var(--radius-lg);
+  padding: 30px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--gray-200);
+  transition: var(--transition);
+}
+
+.dashboard-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: rgba(79, 70, 229, 0.12);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.card-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--gray-900);
+}
+
+.card-header .btn-text {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--brand);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.card-header .btn-text:hover {
+  color: var(--brand-dark);
+  text-decoration: underline;
+}
+
+/* Orders List on Dashboard */
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.order-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 24px;
+  background-color: var(--gray-50);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--gray-200);
+  border-left: 4px solid var(--brand);
+  transition: var(--transition);
+}
+
+.order-item:hover {
+  background-color: var(--blue-50);
+  border-color: var(--brand-light);
+  transform: translateX(4px);
+}
+
+.order-left {
+  flex: 1.2;
+}
+
+.order-id {
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.order-pharmacy,
+.order-distributor {
+  color: var(--gray-500);
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.order-middle {
+  flex: 1;
+  text-align: center;
+}
+
+.order-amount {
+  font-weight: 700;
+  color: var(--success);
+  margin-bottom: 4px;
+  font-size: 15px;
+}
+
+.order-date {
+  color: var(--gray-400);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.order-right {
+  flex: 0 0 auto;
+}
+
+/* Low Stock analytical alerts */
+.low-stock-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.low-stock-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 24px;
+  background-color: var(--gray-50);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--gray-200);
+  transition: var(--transition);
+}
+
+.low-stock-item:hover {
+  border-color: rgba(220, 38, 38, 0.25);
+  background-color: var(--danger-bg);
+}
+
+.item-info {
+  flex: 0 0 200px;
+}
+
+.item-name {
+  font-weight: 700;
+  color: var(--gray-900);
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+
+.item-sku {
+  color: var(--gray-400);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.item-stock {
+  flex: 1;
+}
+
+.progress-bar {
+  height: 8px;
+  background-color: var(--gray-200);
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+  border: 1px solid rgba(15, 23, 42, 0.02);
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.progress-fill.danger {
+  background: linear-gradient(90deg, #EF4444, #DC2626);
+}
+
+.progress-fill.warning {
+  background: linear-gradient(90deg, #FBBF24, #F59E0B);
+}
+
+.stock-text {
+  font-size: 12px;
+  color: var(--gray-500);
+  font-weight: 600;
+}
+
+/* Inventory List */
+.inventory-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.inventory-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 24px;
+  background-color: var(--gray-50);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--gray-200);
+  transition: var(--transition);
+}
+
+.inventory-item:hover {
+  background-color: var(--blue-50);
+  border-color: var(--brand-light);
+}
+
+.inventory-item .item-info {
+  flex: 0 0 200px;
+}
+
+.item-level {
+  color: var(--gray-500);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.inventory-item .item-stock {
+  flex: 1;
+}
+
+/* Analytical Quick Actions Panel */
+.quick-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.action-btn {
+  padding: 20px 24px;
+  border-radius: var(--radius-md);
+  border: none;
+  font-weight: 700;
+  transition: var(--transition);
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.action-btn.primary {
+  background: var(--brand-gradient);
+  color: white;
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.2);
+}
+
+.action-btn.primary:hover {
+  background: linear-gradient(135deg, var(--brand-dark), var(--brand));
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.35);
+}
+
+.action-btn.secondary {
+  background-color: white;
+  color: var(--gray-800);
+  border: 1px solid var(--gray-200);
+  box-shadow: var(--shadow-sm);
+}
+
+.action-btn.secondary:hover {
+  background-color: var(--gray-50);
+  border-color: var(--brand-light);
+  color: var(--brand);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Responsive Upgrades */
+@media (max-width: 1024px) {
+  .dashboard-main {
+    padding: 0;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .stat-card {
+    padding: 16px;
+  }
+
+  .quick-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .order-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .order-middle {
+    width: 100%;
+    text-align: left;
+  }
+
+  .order-right {
+    width: 100%;
+  }
+}
